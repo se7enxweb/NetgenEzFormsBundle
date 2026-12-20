@@ -1,5 +1,5 @@
 {
-    "name": "netgen/ez-forms-bundle",
+    "name": "se7enxweb/ez-forms-bundle",
     "description": "Integration of Symfony's Form component with eZ Platform Public API",
     "type": "ezplatform-bundle",
     "license": "GPL-2.0-only",
@@ -19,8 +19,12 @@
         }
     ],
     "require": {
+        "php": "^7.1 || ^8.0",
         "symfony/symfony": "^2.8|^3.2",
         "ezsystems/ezpublish-kernel": "*"
+    },
+    "replace": {
+        "netgen/ez-forms-bundle": "self.version"
     },
     "require-dev": {
         "ezsystems/ezpublish-kernel": "^6.9",
@@ -43,7 +47,7 @@
     },
     "extra": {
         "branch-alias": {
-            "dev-master": "2.x-dev"
+            "dev-2.x": "2.x-dev"
         }
     }
 }
